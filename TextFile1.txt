@@ -1,0 +1,1 @@
+The C# code uses HttpClient to download the published Google Doc and HtmlAgilityPack to extract each character and its X and Y coordinates. It stores the characters in a dictionary using their coordinates as keys and tracks the grid dimensions. Finally, it prints the characters in the correct positions, filling empty spaces where necessary to reveal the secret message.

@@ -31,8 +31,8 @@ namespace AssessmentOne
         //}
 
         public static string ReturnUniqueWordsDelimited(
-    Dictionary<string, string> words,
-    string delimiter)
+        Dictionary<string, string> words,
+        string delimiter)
         {
             if (words == null || words.Count == 0)
             {
